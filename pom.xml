@@ -308,12 +308,6 @@
                     <version>1.0.0</version>
                     <scope>test</scope>
                 </dependency>
-                <dependency>
-                    <groupId>InSilico</groupId>
-                    <artifactId>VegaPythonEnv-Cddd</artifactId>
-                    <version>1.0.0</version>
-                    <scope>test</scope>
-                </dependency>
             </dependencies>
         </profile>
     </profiles>
