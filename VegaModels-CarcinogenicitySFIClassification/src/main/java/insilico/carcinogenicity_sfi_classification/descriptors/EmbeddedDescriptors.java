@@ -363,8 +363,10 @@ public class EmbeddedDescriptors {
 
         IAtomContainer m;
         try {
+            // Highly cyclic structures are rejected here: enumerating all their paths would not complete
+            Mol.RejectIfTooCyclicForPaths();
             m = Mol.GetStructure();
-        } catch (InvalidMoleculeException e) {
+        } catch (InvalidMoleculeException | GenericFailureException e) {
             log.warn(e.getMessage());
             PW4 = MISSING_VALUE;
             piPC10 = MISSING_VALUE;
