@@ -5,12 +5,12 @@
     <parent>
         <groupId>InSilico</groupId>
         <artifactId>VegaModels-Human</artifactId>
-        <version>1.2</version>
+        <version>1.2.1</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>VegaModels-CramerToxTree</artifactId>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
 
     <name>Cramer classification (TOXTREE)</name>
     <description>
@@ -21,7 +21,7 @@
         <dependency>
             <groupId>InSilico</groupId>
             <artifactId>ToxTreeRules</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.1</version>
         </dependency>
     </dependencies>
 

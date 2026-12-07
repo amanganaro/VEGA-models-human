@@ -5,12 +5,12 @@
     <parent>
         <groupId>InSilico</groupId>
         <artifactId>VegaModels-Human</artifactId>
-        <version>1.2</version>
+        <version>1.2.1</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>VegaModels-SkinSensitizationToxTree</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
 
     <properties>
         <maven.compiler.source>15</maven.compiler.source>
@@ -21,21 +21,6 @@
     <description>
         Skin Sensitization classification model based on ToxTree rules
     </description>
-
-    <dependencies>
-
-        <dependency>
-            <!--
-                Pinned to the version CDK 2.3 is built against, the one every other module gets transitively.
-                It used to be LATEST, which resolved to 1.4: that release no longer has
-                Graph.parse(String, boolean, Set), so every SMILES conversion failed with NoSuchMethodError.
-            -->
-            <groupId>uk.ac.ebi.beam</groupId>
-            <artifactId>beam-core</artifactId>
-            <version>1.3.3</version>
-        </dependency>
-
-    </dependencies>
 
     <build>
         <plugins>
