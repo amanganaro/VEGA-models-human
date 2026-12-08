@@ -12,35 +12,12 @@
     <artifactId>VegaModels-EyeIrritationSarpy</artifactId>
     <version>1.0.0</version>
 
+    <name>Eye Irritation (CONCERT/SarPy)</name>
+    <description>Eye Irritation classification model (CONCERT/SarPy)</description>
 
     <properties>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>11</maven.compiler.target>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.eye_irritation_sarpy.ismEyeIrritationSarpy</model.name.arg>
     </properties>
-
-    <name>Eye Irritation (CONCERT/SarPy)</name>
-    <description>-</description>
-
-    <dependencies>
-
-
-    </dependencies>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.8.1</version>
-                <configuration>
-                    <source>11</source>
-                    <target>11</target>
-
-                </configuration>
-            </plugin>
-
-        </plugins>
-    </build>
-
 
 </project>

@@ -18,8 +18,8 @@
     </description>
 
     <properties>
-        <maven.compiler.source>15</maven.compiler.source>
-        <maven.compiler.target>15</maven.compiler.target>
+        <!-- points to the model Java class, needed for the TS deployment procedure -->
+        <model.name.arg>insilico.ld50.ismLD50</model.name.arg>
     </properties>
 
 </project>
